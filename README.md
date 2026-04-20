@@ -60,13 +60,8 @@ Zero-config cache sharing, request coalescing, and unified invalidation across i
 </td>
 <td width="50%">
 
-#### 🏗️ Feature Factory `@ Brevo`
-**AI-powered feature delivery using ADK**
-
-Converts product requirements into implemented, tested code across the entire system
-
-`ADK` `Claude Code` `MCP Servers` `TypeScript`
-
+#### 🏗️ Creative `@ Brevo`
+**Team Creative**
 </td>
 </tr>
 </table>
