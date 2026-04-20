@@ -12,7 +12,7 @@
 
 ### `> whoami`
 
-Lead Software Engineer at **Brevo**. I build AI agent systems that automate software delivery — from feature description to shipped PRs across multi-repo codebases. Currently building an AI-powered feature factory using **ADK** at Brevo.
+Lead Software Engineer at **Brevo**. I build AI agent systems that automate software delivery — from feature description to shipped PRs across multi-repo codebases. Currently building an AI-powered Anvil.
 
 Creator of **Anvil**, **Swarm**, and **@dtsl/rtk-query**.
 
@@ -97,14 +97,6 @@ Converts product requirements into implemented, tested code across the entire sy
          ├── Automated React 16→19 migrations via MCP, -90% manual effort
          ├── Low-code campaign editors reaching 200K+ monthly users
          └── Grafana observability, -35% incident MTTD
-
-1a1a2e  Freecharge (Axis Bank) — Senior SDE (Sep 2021 – Oct 2022)
-         ├── Axis Bank Billpay frontend architecture
-         └── Autopay & Secure Payments, +24% recurring revenue
-
-0a0a0a  Cognizant — Software Engineer (Oct 2018 – Sep 2021)
-         ├── Legacy jQuery → React/TypeScript modernization
-         └── Production systems handling 100K+ daily users
 ```
 
 ---
