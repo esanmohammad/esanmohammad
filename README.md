@@ -8,10 +8,14 @@
   <a href="https://www.npmjs.com/~esankhan3"><img src="https://img.shields.io/badge/npm-esankhan3-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm"></a>
 </p>
 
-I'm a Lead Software Engineer at **Brevo**, based in Noida, India. I build the tools that make
-engineers — and the AI agents working next to them — faster: code search and code intelligence
-for agents, pipelines that take a feature from a sentence to a reviewed pull request, and the
-frontend architecture underneath large product surfaces.
+I'm a Lead Software Engineer at **Brevo**, the CRM and marketing platform, based in Noida, India.
+At work I build the visual, low-code editors marketers use to design their campaigns, the
+micro-frontend architecture of a large web app, and AI tooling and code intelligence for our
+engineering teams.
+
+Outside the product, I build the tools that make engineers — and the AI agents working next to
+them — faster: code search for agents, and pipelines that take a feature from a sentence to a
+reviewed pull request.
 
 ## What I work on
 
