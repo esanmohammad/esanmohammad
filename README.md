@@ -1,110 +1,113 @@
-<div align="center">
+<p align="center">
+  <img src="assets/header.svg" alt="Esan Mohammad — Lead Software Engineer at Brevo. AI agents, code intelligence, developer platforms and frontend architecture." width="100%">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:0f3460&height=200&section=header&text=Esan%20Mohammad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20AI%20agents%20that%20ship%20real%20code.&descSize=18&descColor=818cf8&descAlignY=55" width="100%"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/esanmohammad/"><img src="https://img.shields.io/badge/LinkedIn-esanmohammad-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:esankhan3@gmail.com"><img src="https://img.shields.io/badge/Email-esankhan3%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.npmjs.com/~esankhan3"><img src="https://img.shields.io/badge/npm-esankhan3-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esanmohammad/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:esankhan3@gmail.com)
-[![Brevo](https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=brevo&logoColor=white)](https://www.brevo.com)
+I'm a Lead Software Engineer at **Brevo**, based in Noida, India. I build the tools that make
+engineers — and the AI agents working next to them — faster: code search and code intelligence
+for agents, pipelines that take a feature from a sentence to a reviewed pull request, and the
+frontend architecture underneath large product surfaces.
 
-</div>
+## What I work on
 
----
+- **Code intelligence for AI agents.** Hybrid semantic and exact search, call graphs, impact
+  analysis and cross-repo links, served over MCP so coding agents can answer *where is this* and
+  *what breaks if I change it* across every repository, not just the one that's open.
+- **AI agent pipelines.** Multi-stage flows — clarify, plan, build, review, open the PR — that
+  coordinate coding agents across repos and work with whichever model provider you bring.
+- **Agent infrastructure.** Caching, sandboxes and cost controls for agent workloads, so they're
+  cheaper, faster and safer to run.
+- **Frontend architecture.** Micro-frontend platforms, shared data layers across independently
+  deployed apps, low-code editors and large React upgrades.
+- **Developer platforms.** Search and indexing infrastructure, observability, CI and release
+  automation.
 
-### `> whoami`
-
-Lead Software Engineer at **Brevo**. I build AI agent systems that automate software delivery — from feature description to shipped PRs across multi-repo codebases. Currently building an AI-powered Anvil.
-
-Creator of **Anvil**, **Swarm**, and **@dtsl/rtk-query**.
-
----
-
-### `> ls ./projects`
+## Selected open source
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 🔨 [Anvil](https://github.com/esanmohammad/Anvil)
-**AI agents that ship features across multi-repo codebases**
+### [code-search-mcp](https://github.com/esanmohammad/code-search-mcp)
+MCP server for code search across all your repositories: semantic and exact search, call graphs,
+impact analysis and cross-repo links for Claude Code, Cursor and other coding agents. Runs locally
+or self-hosted for a team.
 
-8-stage pipeline: `Clarify → Requirements → Specs → Tasks → Build → Validate → Ship`
-
-AST knowledge graphs · Cross-repo dependency detection · Convention learning · Code Search MCP server with 11 tools
-
-`TypeScript` `React` `Tree-sitter` `LanceDB` `Graphology`
+<sub>TypeScript · Zoekt · LanceDB · tree-sitter · MCP</sub><br>
+<a href="https://www.npmjs.com/package/@esankhan3/code-search-mcp"><img src="https://img.shields.io/npm/v/@esankhan3/code-search-mcp?style=flat-square&label=npm&color=cb3837" alt="npm"></a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### ⚡ [Swarm](https://github.com/esanmohammad/swarm)
-**AI agent orchestration framework**
+### [Anvil](https://github.com/esanmohammad/Anvil)
+Provider-agnostic AI dev pipeline: clarify → plan → build → review → PR across your repos,
+mixing LLM providers per stage with your own keys. No vendor lock-in.
 
-CLI + web dashboard coordinating Claude Code sub-agents through a structured dev pipeline
-
-Real-time monitoring · Cost tracking · Parallel execution · Budget controls
-
-`TypeScript` `React 19` `Vite 6` `Tailwind CSS 4` `WebSockets`
+<sub>TypeScript · multi-agent pipelines · Claude, OpenAI, Gemini</sub><br>
+<a href="https://github.com/esanmohammad/Anvil/stargazers"><img src="https://img.shields.io/github/stars/esanmohammad/Anvil?style=flat-square&color=7aa2ff" alt="Stars"></a>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 🔄 [MFE API Caching](https://github.com/esanmohammad/Micro-Frontend-API-caching)
-**`@dtsl/rtk-query` — Cross-MFE state synchronization**
+### [AgentCache](https://github.com/esanmohammad/AgentCache)
+The cache built for agent workloads: one Go binary in front of OpenAI, Anthropic, Gemini and
+Google ADK that cuts tokens, latency and spend on repetitive agent traffic — with a bounded
+false-positive rate and no client changes.
 
-Zero-config cache sharing, request coalescing, and unified invalidation across independently deployed micro-frontends
-
-`React 18` `Redux Toolkit 2.2` `Module Federation` `Turborepo`
+<sub>Go · semantic + exact caching · streaming</sub>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 🏗️ Creative `@ Brevo`
-**Team Creative**
+### [Hivemind](https://github.com/esanmohammad/swarm)
+Describe a feature, get working, tested code. A CLI and live dashboard that orchestrate Claude
+Code sub-agents through a staged pipeline, from requirements to passing tests.
+
+<sub>TypeScript · React · WebSockets · Claude Code</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Nexus](https://github.com/esanmohammad/Nexus)
+ZIP to live sandbox in seconds: isolated, shareable sandboxes with versioning, rollback and an MCP
+tool, so an agent can deploy what it just built.
+
+<sub>TypeScript · Docker · MCP</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [federated-query](https://github.com/esanmohammad/Micro-Frontend-API-caching)
+One cache for every micro-frontend: a drop-in RTK Query replacement that shares data, coalesces
+requests and keeps invalidation consistent across independently deployed apps.
+
+<sub>TypeScript · Redux Toolkit · Module Federation</sub>
+
 </td>
 </tr>
 </table>
 
----
+## Toolbox
 
-### `> cat ./skills.json`
+**Languages** &nbsp; TypeScript · JavaScript · Go · C#<br>
+**AI & agents** &nbsp; Claude Code · MCP servers · agent orchestration · Google ADK · embeddings & retrieval<br>
+**Frontend** &nbsp; React · Next.js · micro-frontends · Redux Toolkit · Module Federation<br>
+**Backend & infra** &nbsp; Node.js · GraphQL · WebSockets · Docker · GitHub Actions<br>
+**Search & data** &nbsp; Zoekt · LanceDB · SQLite · tree-sitter<br>
+**Observability** &nbsp; Grafana · Datadog · Sentry
 
-```json
-{
-  "languages":     ["TypeScript", "JavaScript", "Golang", "C#"],
-  "frontend":      ["React 19", "Next.js", "Micro-Frontends", "RTK Query", "Redux", "Zustand"],
-  "backend":       ["Node.js", "REST APIs", "GraphQL", "WebSockets"],
-  "ai_and_tools":  ["Claude Code", "MCP Servers", "ADK", "AI Agent Orchestration", "Tree-sitter"],
-  "build":         ["Vite", "Webpack", "Turborepo", "Docker", "GitHub Actions"],
-  "observability": ["Grafana", "Datadog", "Sentry", "Storybook"]
-}
-```
+## Right now
 
----
+Growing **code-search-mcp** into the code-context layer for coding agents, and exploring how
+agents can plan and ship changes that span many repositories safely.
 
-### `> git log --oneline ./career`
-
-```
-0f3460e  Brevo — Lead Software Engineer (Nov 2022 – Present)
-         ├── AI-powered feature factory using ADK
-         ├── RTK Query wrapper for 12+ MFEs, -40% redundant API calls
-         ├── Automated React 16→19 migrations via MCP, -90% manual effort
-         ├── Low-code campaign editors reaching 200K+ monthly users
-         └── Grafana observability, -35% incident MTTD
-```
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=esanmohammad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a0a&title_color=818cf8&icon_color=38bdf8&text_color=ffffff&ring_color=818cf8" height="170"/>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=esanmohammad&theme=tokyonight&hide_border=true&background=0a0a0a&ring=818CF8&fire=38BDF8&currStreakLabel=818CF8&sideLabels=818CF8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=555555" height="170"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:0f3460&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center"><sub>Open to conversations about developer tooling, AI agents and code intelligence.</sub></p>
